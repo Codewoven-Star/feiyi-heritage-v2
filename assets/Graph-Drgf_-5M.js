@@ -1,1 +1,0 @@
-import{_ as e}from"./_plugin-vue_export-helper-DlAUqK2U.js";import{c as r,a as s,p as t,o as c}from"./index-CGR8fsFF.js";const o={class:"graph-page"},p=["src"],_={__name:"Graph",setup(n){const a=t(()=>"/graph-api/index.html");return(l,m)=>(c(),r("div",o,[s("iframe",{src:a.value,class:"graph-iframe"},null,8,p)]))}},d=e(_,[["__scopeId","data-v-a80e9954"]]);export{d as default};
